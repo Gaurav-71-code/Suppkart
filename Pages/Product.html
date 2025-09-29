@@ -481,6 +481,24 @@
 					showAuthForm('forgot-form');
 				});
 			}
+
+			// Add to Cart and Wishlist functionality
+			const addToCartBtn = document.querySelector('.add-to-cart-btn');
+			const addToWishlistBtn = document.querySelector('.add-to-wishlist-btn');
+
+			if (addToCartBtn) {
+				addToCartBtn.addEventListener('click', function() {
+					// Redirect to cart page
+					window.location.href = 'Cart.html';
+				});
+			}
+
+			if (addToWishlistBtn) {
+				addToWishlistBtn.addEventListener('click', function() {
+					// Redirect to wishlist page
+					window.location.href = 'Wishlist.html';
+				});
+			}
 		});
 	</script>
 	<script src="../Js/auth.js"></script>

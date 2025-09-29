@@ -478,6 +478,16 @@
 					showAuthForm('forgot-form');
 				});
 			}
+
+			// Product name click functionality
+			const productNames = document.querySelectorAll('.product-name');
+			productNames.forEach(productName => {
+				productName.style.cursor = 'pointer';
+				productName.addEventListener('click', function() {
+					// Redirect to product page
+					window.location.href = 'Product.html';
+				});
+			});
 		});
 	</script>
 	<script src="../Js/auth.js"></script>
